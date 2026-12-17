@@ -1,0 +1,33 @@
+---
+title: "Curriculum Vitae"
+---
+
+<!-- Put your CV PDF in this folder as cv.pdf to activate the download button -->
+[Download CV (PDF)](cv.pdf){.btn .btn-primary}
+
+## Experience
+
+**Finance Accounts Assistant** · CarePoint Care, UK · Jul 2025 – present
+
+**Financial Services Consultant** · ICEA Lion Group Insurance, Kenya · 2019 – 2022
+
+## Education
+
+**MSc Global Finance (Extended Professional Practice)** · Coventry University London · expected Feb 2027
+
+**BCom Finance** · University of Nairobi · 2017 – 2020
+
+**CPA Sections 1–4** · KASNEB · 2010 – 2012
+
+## Publications
+
+- Ngetich, D. (2026). *Digital Financial Inclusion and Poverty in Sub-Saharan Africa.* SSRN. doi:10.2139/ssrn.7197939
+- Ngetich, D. (2026). *Governance-Ready Machine Learning for Credit Risk.* SSRN. doi:10.2139/ssrn.6387480
+
+## Skills
+
+Python · R · Stata · SQL · Excel · Power BI · panel econometrics · machine learning for credit risk · LaTeX
+
+## Community
+
+Founder, Kosirai Starlight Library Centre (registered community-based organisation), Uasin Gishu County, Kenya

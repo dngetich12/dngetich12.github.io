@@ -1,0 +1,31 @@
+---
+title: "Projects"
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### PanelTrust
+Open-source Python package for small-panel diagnostics and index construction: entropy-weight and PCA indices, rank-reversal checks, Hausman, Wooldridge and Pesaran CD tests, plus Monte Carlo identification checks.
+
+*Status: in development (v0.1 coming soon)*
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### calibrust
+Credit-scoring model validation toolkit covering discrimination, calibration, population stability (PSI) and explanation stability, with HTML reports.
+
+*Status: in development (v0.1 coming soon)*
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### SACCO credit-risk tool
+Early-stage idea for credit-risk reporting for Kenyan SACCOs. Customer discovery is under way.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### The Money & Fintech Brief
+A YouTube channel explaining fintech and finance: [@TheMoneyFintechBrief](https://www.youtube.com/@TheMoneyFintechBrief)
+:::
+
+:::

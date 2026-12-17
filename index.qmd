@@ -1,0 +1,7 @@
+---
+title: "Welcome"
+date: 2026-12-17
+categories: [news]
+---
+
+This site collects my research, open-source tools and writing on inclusive fintech and responsible AI.

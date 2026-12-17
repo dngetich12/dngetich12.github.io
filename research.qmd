@@ -1,0 +1,25 @@
+---
+title: "Research"
+---
+
+## Working papers
+
+**Governance-Ready Machine Learning for Credit Risk: Calibration, Explainability, and Regulatory Compliance**
+*SSRN, 2026* · [DOI: 10.2139/ssrn.6387480](https://doi.org/10.2139/ssrn.6387480)
+
+I benchmark XGBoost, Random Forest and Logistic Regression for credit default prediction against EBA, CFPB and APRA governance expectations, with a focus on calibration and explainability.
+
+---
+
+**Digital Financial Inclusion and Poverty in Sub-Saharan Africa: Evidence from Panel Data and Methodological Lessons for Small Macro Panels**
+*SSRN Working Paper No. 1, 2026* · [DOI: 10.2139/ssrn.7197939](https://doi.org/10.2139/ssrn.7197939)
+
+I build a composite Digital Financial Inclusion Index (PCA and entropy weighting) for 45 SSA countries (2010–2022) using IMF FAS, World Bank WDI and PIP data. Fixed-effects estimates associate a one-standard-deviation rise in the index with roughly 1.85 percentage points lower poverty headcount. Dynamic GMM, threshold and quantile models all fail to identify effects in a panel of about 28 countries. Monte Carlo checks show this comes from sample size, not from the data alone. That finding motivates my doctoral agenda.
+
+## Work in progress
+
+- **Economics of GMO policy uncertainty in Kenya**: a quantitative study of the economic costs of Kenya's biotechnology policy compared with the rest of Sub-Saharan Africa.
+
+## Profiles
+
+[Google Scholar](https://scholar.google.com/citations?user=1Tug0sEAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0004-1545-5830) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10637776)

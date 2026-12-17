@@ -1,0 +1,11 @@
+/*-- scss:defaults --*/
+$primary: #14213d;
+$navbar-bg: #14213d;
+$navbar-fg: #ffffff;
+$link-color: #1f4e8c;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+h1, h2, h3 { color: #14213d; font-weight: 600; }
+.quarto-title-meta, .about-entity .subtitle { color: #c9a227; }
+.btn-primary { background-color: #14213d; border-color: #14213d; }
